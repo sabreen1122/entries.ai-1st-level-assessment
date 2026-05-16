@@ -1,0 +1,6 @@
+a=int(input("Enter a sentence"))
+int="the bird,the dod,the cat"
+temp=0
+for i in range(i):
+    for j in range(wordfrequency(len(str))):
+        print(int)
